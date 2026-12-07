@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-dm), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-sans);
+
+  /* --- Marketplace Palette: White Canvas + Charcoal Ink + Vibrant Orange --- */
+  --color-paper: #FFFFFF;
+  --color-ink: #1C2026;
+  --color-muted: #66707D;
+  --color-line: #E6E8EC;
+  --color-sand: #F5F6F8;
+
+  /* --- Primary Action & Deal Accent --- */
+  --color-accent: #F27A1A;
+  --color-accent-dark: #D45E00;
+  --color-accent-soft: #FFF2E6;
+
+  /* --- Surfaces --- */
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F8F9FB;
+
+  /* --- Secondary Brand & Trust --- */
+  --color-trust: #1C2026;
+  --color-trust-soft: #ECEEF2;
+
+  /* --- Ratings & Highlights --- */
+  --color-gold: #D97706;
+  --color-gold-soft: #FEF3C7;
+
+  /* --- Status --- */
+  --color-danger: #DC2626;
+  --color-danger-soft: #FEE2E2;
+
+  --color-success: #15803D;
+  --color-success-soft: #DCFCE7;
+
+  --color-warning: #D97706;
+  --color-warning-soft: #FEF3C7;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9CFD6;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Buy now panel */
+@keyframes drawer-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.drawer-in { animation: drawer-in 220ms ease-out; }
+.fade-in { animation: fade-in 200ms ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer-in,
+  .fade-in { animation: none; }
+}

@@ -184,7 +184,7 @@ export default function LoginPage() {
         {/* REGISTER */}
         <div className="mt-8 border-t border-line pt-6">
           <p className="text-center text-sm text-muted">
-            Don't have an account?{" "}
+           Don&apos;t have an account?{" "}
             <Link
               href="/register"
               className="font-semibold text-accent-dark hover:underline"

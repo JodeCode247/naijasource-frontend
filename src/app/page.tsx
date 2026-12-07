@@ -1,8 +1,5 @@
-import CategoryIndex from "@/components/home/CategoryIndex";
 import HomeHero from "@/components/home/HomeHero";
-import ProcessSteps from "@/components/home/ProcessSteps";
 import ProductShelf from "@/components/home/ProductShelf";
-import WholesaleBand from "@/components/home/WholesaleBand";
 
 import { CATEGORIES } from "@/constants/categories";
 import { getCategoryPreview, getLatestProducts } from "@/lib/api/products";

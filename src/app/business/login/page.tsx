@@ -186,7 +186,7 @@ export default function BusinessLoginPage() {
         {/* REGISTER */}
         <div className="mt-8 border-t border-line pt-6 text-center">
           <p className="text-sm text-muted">
-            Don't have a business account?{" "}
+            Don&apos;t have a Business account?{" "}
             <Link
               href="/business/register"
               className="font-semibold text-accent transition hover:text-accent-dark"

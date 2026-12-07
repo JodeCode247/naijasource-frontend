@@ -48,7 +48,6 @@ export default function OrdersPage() {
 
   const {
     orders,
-    total,
     loading,
     loadingMore,
     error,
@@ -323,7 +322,7 @@ export default function OrdersPage() {
         {!loading && error && (
           <section className="mt-7 border border-line bg-white px-6 py-14 text-center">
             <h2 className="text-lg font-semibold">
-              We couldn't load your orders
+              We couldn&apos;t load your orders
             </h2>
 
             <p className="mt-2 text-sm text-muted">{error}</p>
@@ -370,7 +369,7 @@ export default function OrdersPage() {
                 </button>
               ) : (
                 <p className="text-xs text-muted">
-                  You've reached the end of your order history.
+                  You have reached the end of your order history.
                 </p>
               )}
 

@@ -68,5 +68,5 @@ export async function middleware(request: NextRequest) {
 
 export const config = {
   // Only run on protected areas
-  matcher: ["/profile/:path*", "/business/:path*"],
+  matcher: ["/profile/:path*", "/business/:path*","/admin/:path*","/admins/:path*"],
 };

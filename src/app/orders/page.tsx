@@ -148,8 +148,8 @@ export default function OrdersPage() {
             </h2>
 
             <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-muted">
-              Please log in to your account to access your order history and
-              track your purchases.
+              Please log in to your account to access your order history
+              
             </p>
 
             <Link
@@ -158,16 +158,7 @@ export default function OrdersPage() {
             >
               Log in to your account
             </Link>
-
-            <p className="mt-4 text-xs text-muted">
-              Don&apos;t have an account?{" "}
-              <Link
-                href="/register"
-                className="font-semibold text-accent hover:underline"
-              >
-                Create an account
-              </Link>
-            </p>
+            
           </section>
         )}
 

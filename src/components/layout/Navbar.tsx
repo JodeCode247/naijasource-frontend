@@ -123,8 +123,8 @@ export default function Navbar({ payload }: { payload: SessionUser | null }) {
   const router = useRouter();
   const [loggingOut, setLoggingOut] = useState(false);
 
-  function goSearch(q: string) {
-    router.push(`/search?q=${encodeURIComponent(q)}`);
+  function goSearch(query: string) {
+    router.push(`/search?query=${encodeURIComponent(query)}`);
   }
 
   async function handleLogout() {

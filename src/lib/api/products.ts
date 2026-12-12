@@ -60,7 +60,7 @@ export async function getProducts(query: ProductQuery = {}): Promise<ProductsRes
       brand: query.brand,
       min_price: query.minPrice,
       max_price: query.maxPrice,
-      search: query.search,
+      query: query.search,
       page: query.page ?? 1,
       limit,
     },
@@ -145,7 +145,7 @@ export interface FeedFilters {
   brand?: string;
   minPrice?: string;
   maxPrice?: string;
-  q?: string;
+  query?: string;
 }
 
 export interface FeedBatch {
@@ -201,7 +201,7 @@ async function getPlainBatch(filters: FeedFilters, page: number): Promise<FeedBa
     brand: filters.brand,
     minPrice: filters.minPrice,
     maxPrice: filters.maxPrice,
-    search: filters.q,
+    search: filters.query,
     page,
     limit: PAGE_SIZE,
   });
@@ -210,8 +210,17 @@ async function getPlainBatch(filters: FeedFilters, page: number): Promise<FeedBa
 
 /**
  * The one function the product page and the "See more" button both use.
- * No category and no search: a mix of every category. Otherwise: a plain list.
+ * No category and no search: a mix of every category.
+ * Otherwise: a plain list.
  */
-export function fetchProductBatch(filters: FeedFilters, page: number): Promise<FeedBatch> {
-  return !filters.category && !filters.q ? getMixedBatch(filters, page) : getPlainBatch(filters, page);
+export async function fetchProductBatch(
+  filters: FeedFilters,
+  page: number,
+): Promise<FeedBatch> {
+  if (!filters.category && !filters.query && !filters.brand &&
+      !filters.minPrice && !filters.maxPrice) {
+    return getMixedBatch(filters, page);
+  }
+
+  return getPlainBatch(filters, page);
 }

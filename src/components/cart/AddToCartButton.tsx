@@ -67,7 +67,7 @@ export default function AddToCartButton({
         type="button"
         onClick={handleClick}
         disabled={status === "loading"}
-        className={`h-8 w-full rounded-md px-1.5 text-xs font-semibold sm:h-10 sm:px-3 sm:text-sm transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${STYLES[variant]} ${className}`}
+        className={`h-10 w-full rounded-md px-3 text-sm font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 ${STYLES[variant]} ${className}`}
       >
         {label}
       </button>

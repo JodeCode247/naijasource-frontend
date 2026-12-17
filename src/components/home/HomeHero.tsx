@@ -90,7 +90,6 @@ export default function HomeHero({ featured }: { featured: Product[] }) {
             <div className="grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-rows-[auto_auto]">
               <Tile product={lead} large />
               {second && <Tile product={second} />}
-              {third && <Tile product={third} />}
             </div>
           </div>
         ) : null}

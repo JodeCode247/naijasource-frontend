@@ -26,7 +26,7 @@ export default async function HomePage() {
   return (
     <div className="mx-auto max-w-[1440px] px-3.5 pt-3 sm:px-6 sm:pt-5 lg:px-10">
       <div className="space-y-9 sm:space-y-12">
-        <HomeHero featured={latest.slice(0, 3)} />
+        <HomeHero featured={latest.slice(0, 5)} />
 
 
         <ProductShelf

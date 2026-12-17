@@ -31,7 +31,7 @@ export default function ProductShelf({ id, title, href, products, linkLabel = "V
 
       <ProductGrid
         products={products}
-        className="grid grid-cols-3 gap-x-2 gap-y-6 sm:gap-x-4 sm:gap-y-9 md:grid-cols-4"
+        className="grid grid-cols-2 gap-x-2 gap-y-6 sm:gap-x-4 sm:gap-y-9 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-5"
       />
     </section>
   );
